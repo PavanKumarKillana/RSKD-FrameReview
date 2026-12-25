@@ -1,0 +1,11 @@
+{
+  "computer": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "cfr_source_bytes": 87977,
+  "cfr_frames": 360,
+  "cfr_cache_bytes": 7153852,
+  "box_rows": 3,
+  "mean_pg_column_size_bytes": 107.0,
+  "boxes_total_relation_bytes": 49152,
+  "note": "Small sample. Relation size includes page and index allocation."
+}

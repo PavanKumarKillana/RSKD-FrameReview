@@ -1,0 +1,273 @@
+{
+  "computer": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "method": "API JPEG SHA-256 compared with independently selected FFmpeg source frames",
+  "note": "Exact hashes require matching FFmpeg builds.",
+  "results": [
+    {
+      "clip": "cfr",
+      "frames": 360,
+      "checks": [
+        {
+          "frame": 201,
+          "timestamp": 6.7067,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 45,
+          "timestamp": 1.5015,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 132,
+          "timestamp": 4.4044,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 87,
+          "timestamp": 2.9029,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 157,
+          "timestamp": 5.238566666666666,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 86,
+          "timestamp": 2.8695333333333335,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 326,
+          "timestamp": 10.877533333333334,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 40,
+          "timestamp": 1.3346666666666667,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 178,
+          "timestamp": 5.939266666666667,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 299,
+          "timestamp": 9.976633333333334,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 130,
+          "timestamp": 4.337666666666666,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 321,
+          "timestamp": 10.7107,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 0,
+          "timestamp": 0.0,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 215,
+          "timestamp": 7.1738333333333335,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 230,
+          "timestamp": 7.674333333333333,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 208,
+          "timestamp": 6.940266666666667,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 46,
+          "timestamp": 1.5348666666666666,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 124,
+          "timestamp": 4.137466666666667,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 301,
+          "timestamp": 10.043366666666667,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 100,
+          "timestamp": 3.3366666666666664,
+          "match": true,
+          "distance": 0
+        }
+      ],
+      "correct": 20,
+      "off_by_one": 0,
+      "off_by_more_or_unmatched": 0,
+      "distinct_gaps": [
+        0.03337
+      ]
+    },
+    {
+      "clip": "vfr",
+      "frames": 145,
+      "checks": [
+        {
+          "frame": 100,
+          "timestamp": 7.5,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 22,
+          "timestamp": 1.4666666666666666,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 66,
+          "timestamp": 4.4,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 43,
+          "timestamp": 2.8666666666666667,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 78,
+          "timestamp": 5.3,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 20,
+          "timestamp": 1.3333333333333333,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 89,
+          "timestamp": 6.4,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 65,
+          "timestamp": 4.333333333333333,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 0,
+          "timestamp": 0.0,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 107,
+          "timestamp": 8.2,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 115,
+          "timestamp": 9.0,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 104,
+          "timestamp": 7.9,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 23,
+          "timestamp": 1.5333333333333334,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 62,
+          "timestamp": 4.133333333333334,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 50,
+          "timestamp": 3.3333333333333335,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 51,
+          "timestamp": 3.4,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 70,
+          "timestamp": 4.666666666666667,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 101,
+          "timestamp": 7.6,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 88,
+          "timestamp": 6.3,
+          "match": true,
+          "distance": 0
+        },
+        {
+          "frame": 112,
+          "timestamp": 8.7,
+          "match": true,
+          "distance": 0
+        }
+      ],
+      "correct": 20,
+      "off_by_one": 0,
+      "off_by_more_or_unmatched": 0,
+      "distinct_gaps": [
+        0.06667,
+        0.1
+      ]
+    }
+  ]
+}
