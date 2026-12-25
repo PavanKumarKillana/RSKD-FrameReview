@@ -1,0 +1,9 @@
+.git
+.venv
+.test-runtime
+.local-test
+frontend/node_modules
+frontend/dist
+**/__pycache__
+**/*.pyc
+
