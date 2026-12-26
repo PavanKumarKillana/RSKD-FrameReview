@@ -172,7 +172,7 @@ function App(){
           {b.id===selected&&<rect data-box={b.id} data-handle="resize" className="handle" x={(b.x+b.w)*1000-7} y={(b.y+b.h)*1000-10} width="14" height="20" vectorEffect="non-scaling-stroke"/>}
          </g>)}
         </svg>
-        {valid&&displayBoxes.map((b,i)=><span key={b.id||'draft'} className="boxtag" style={{left:b.x*100+'%',top:b.y*100+'%'}}>{b.label}</span>)}
+        {valid&&displayBoxes.map((b,i)=><span key={b.id||'draft'} className={'boxtag'+(b.y<.05?' inside':'')} style={{left:b.x*100+'%',top:b.y*100+'%'}}>{b.label}</span>)}
        </div>
       </div>
       <div className="transport">

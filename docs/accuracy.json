@@ -1,6 +1,6 @@
 {
-  "computer": "Windows-11-10.0.26300-SP0",
-  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "computer": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "processor": "",
   "method": "API JPEG SHA-256 compared with independently selected FFmpeg source frames",
   "note": "Exact hashes require matching FFmpeg builds.",
   "results": [

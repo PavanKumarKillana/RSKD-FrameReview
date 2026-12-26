@@ -49,6 +49,45 @@ def test_save_multiple_reload_edit_delete_and_export(client):
     assert client.get(root+"/boxes?frame=37").json() == []
 
 
+def test_label_persistence_update_undo_and_coco_export(client):
+    root = f"/videos/{VFR}"
+    initial_label = "Cyclist-" + uuid4().hex[:8]
+    updated_label = "Motorbike-" + uuid4().hex[:8]
+    box = {"frame": 42, "label": initial_label, "x": .12, "y": .01, "w": .2, "h": .25}
+    created = client.post(root + "/boxes", json=box)
+    assert created.status_code == 201
+    row = created.json()
+    assert row["label"] == initial_label
+
+    # Moving/resizing preserves label
+    moved = client.patch(root + "/boxes/" + row["id"], json={**box, "x": .22, "y": .15, "version": row["version"]})
+    assert moved.status_code == 200
+    row = moved.json()
+    assert row["label"] == initial_label
+
+    # Updating label persists across reload (GET)
+    relabeled = client.patch(root + "/boxes/" + row["id"], json={**box, "x": .22, "y": .15, "label": updated_label, "version": row["version"]})
+    assert relabeled.status_code == 200
+    row = relabeled.json()
+    reloaded = client.get(root + "/boxes?frame=42").json()
+    assert any(r["id"] == row["id"] and r["label"] == updated_label for r in reloaded)
+
+    # Delete and undo (re-create with prior state) restores label and frame
+    assert client.delete(root + "/boxes/" + row["id"], params={"version": row["version"]}).status_code == 200
+    restored = client.post(root + "/boxes", json={"frame": row["frame"], "label": row["label"], "x": row["x"], "y": row["y"], "w": row["w"], "h": row["h"], "version": row["version"]})
+    assert restored.status_code == 201
+    restored_row = restored.json()
+    assert restored_row["label"] == updated_label
+    assert restored_row["frame"] == 42
+
+    # COCO export includes updated category name
+    export = client.get(root + "/export").json()
+    cat = next(c for c in export["categories"] if c["name"] == updated_label)
+    assert any(a["category_id"] == cat["id"] and a["image_id"] == 43 for a in export["annotations"])
+
+    assert client.delete(root + "/boxes/" + restored_row["id"], params={"version": restored_row["version"]}).status_code == 200
+
+
 def test_validation(client):
     root = f"/videos/{CFR}/boxes"
     box = {"frame":0,"label":"Vehicle","x":.1,"y":.2,"w":.3,"h":.4}
