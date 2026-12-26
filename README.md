@@ -7,7 +7,7 @@ FrameReview is a local video annotation studio for the RSKD Labs FS-2 task. It p
 Install Docker Desktop with Compose, start it, and open PowerShell in this folder.
 
 ```powershell
-Set-Location 'C:\Users\killa\Documents\Codex\2026-12-20\i-am-in\RSKD-FrameReview'
+Set-Location 'C:\Users\killa\Documents\RSKD-FrameReview'
 docker compose up --build
 ```
 
